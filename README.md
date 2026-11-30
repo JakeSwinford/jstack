@@ -4,7 +4,7 @@ Agent skills for Claude Code (and any agent that reads `SKILL.md`).
 
 | Skill | What it does |
 |-------|--------------|
-| [`be-delusional`](skills/be-delusional) | Rewrites a tame prompt into an order-of-magnitude version with a hard invariant and a proof bar. By [Dan McAteer](https://github.com/DannyMac180/skills). |
+| [`be-delusional`](skills/be-delusional) | Rewrites a tame prompt into an order-of-magnitude version with a hard invariant and a proof bar. Inspired by [@poteto](https://x.com/poteto/status/2126754224843473374). |
 | [`make-it-impossible`](skills/make-it-impossible) | Mines a repo for mistakes that keep repeating and makes each one impossible: architecture, then types, then lints, then tests, each proven on a real past mistake and shipped as its own PR. Needs [pstack](https://github.com/cursor/plugins/tree/main/pstack). |
 
 The two pair well. `make-it-impossible` is the kind of prompt `be-delusional`
@@ -34,4 +34,4 @@ Install the AI agent skill at https://github.com/JakeSwinford/jstack/tree/main/s
 
 ## License
 
-MIT. `be-delusional` is © Dan McAteer and keeps its own [LICENSE](skills/be-delusional/LICENSE).
+MIT. `be-delusional` keeps its own [LICENSE](skills/be-delusional/LICENSE).
