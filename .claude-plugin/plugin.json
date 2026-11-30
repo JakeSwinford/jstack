@@ -1,0 +1,13 @@
+{
+  "name": "jstack",
+  "version": "0.1.0",
+  "description": "Agent skills: be-delusional (order-of-magnitude prompts) and make-it-impossible (turn a repo's repeated mistakes into checks that make them impossible).",
+  "author": {
+    "name": "Jake Swinford",
+    "url": "https://github.com/JakeSwinford"
+  },
+  "homepage": "https://github.com/JakeSwinford/jstack",
+  "repository": "https://github.com/JakeSwinford/jstack",
+  "license": "MIT",
+  "keywords": ["skills", "prompting", "lint", "formal-verification", "testing", "pstack"]
+}

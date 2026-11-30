@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "jstack",
+  "owner": {
+    "name": "Jake Swinford",
+    "url": "https://github.com/JakeSwinford"
+  },
+  "metadata": {
+    "description": "jstack: agent skills for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "jstack",
+      "source": "./",
+      "description": "be-delusional and make-it-impossible.",
+      "version": "0.1.0",
+      "author": { "name": "Jake Swinford" },
+      "license": "MIT",
+      "homepage": "https://github.com/JakeSwinford/jstack",
+      "category": "development"
+    }
+  ]
+}
