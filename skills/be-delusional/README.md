@@ -1,10 +1,5 @@
 # Be delusional
 
-By [Dan McAteer](https://github.com/DannyMac180), from
-[DannyMac180/skills](https://github.com/DannyMac180/skills/tree/main/be-delusional)
-([Attention Heads](https://www.attentionheads.ai/)). MIT licensed, see
-[LICENSE](LICENSE). Mirrored here unchanged from upstream commit `ab09f6a`.
-
 Give it any task or improvement idea and it cranks the target up by an order of
 magnitude, turning tame, incremental requests into bold, concrete, verifiable
 prompts.
