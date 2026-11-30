@@ -14,8 +14,9 @@
       "source": "./",
       "description": "be-delusional and make-it-impossible.",
       "version": "0.1.0",
-      "author": { "name": "Jake Swinford" },
-      "license": "MIT",
+      "author": {
+        "name": "Jake Swinford"
+      },
       "homepage": "https://github.com/JakeSwinford/jstack",
       "category": "development"
     }

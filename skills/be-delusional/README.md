@@ -1,10 +1,10 @@
 # Be delusional
 
-Give it any task or improvement idea and it cranks the target up by an order of
-magnitude, turning tame, incremental requests into bold, concrete, verifiable
-prompts.
+Turns a modest prompt into one with a target 10x to 100x bigger, plus what must
+not break and how to prove it worked. It writes the prompt and stops, so you
+read it before anything runs.
 
-Inspired by [Lauren Tan (@poteto)](https://x.com/poteto/status/2126754224843473374):
+Based on [@poteto's tweet](https://x.com/poteto/status/2126754224843473374):
 
 > your prompts should feel a little delusional
 >
@@ -13,21 +13,17 @@ Inspired by [Lauren Tan (@poteto)](https://x.com/poteto/status/21267542248434733
 > - turn every bug we've ever fixed into a property test
 > - find all implicit invariants, formally prove them or find counterexamples
 
-## What it does
+## The moves
 
-Before rewriting your prompt, it lays out four things:
+- **Multiply.** "Make it faster" becomes a 10x to 100x number.
+- **Halve.** "Clean it up" becomes half the code deleted with behavior unchanged.
+- **Every.** "Test this bug" becomes every past instance turned into a check.
+- **Prove.** "Check edge cases" becomes every invariant proven or broken.
 
-1. **The tame ceiling.** What modest, local-minimum improvement your current prompt is implicitly settling for.
-2. **The order-of-magnitude lever.** How to push the same axis by 10x to 100x (quantitative leap, radical subtraction, total systematization, or exhaustive proof or counterexample).
-3. **The hard invariant.** The non-negotiable guardrail that stops the aggressive target from cutting corners or breaking behavior.
-4. **The proof bar.** The objective benchmark, test suite, diff metric, or ceiling proof that verifies success.
-
-Then it rewrites your prompt to ask for exactly that, and stops so you can review it before running.
-
-## Examples
+## Usage
 
 ```text
-/be-delusional Speed up our CI test suite, it takes about 12 minutes right now.
-/be-delusional Clean up the legacy billing module so it's easier to maintain.
-/be-delusional Add regression tests for the race condition we just fixed in the queue worker.
+/be-delusional our API p95 is 800ms, can we get it down a bit?
+/be-delusional tidy up the auth module
+/be-delusional add a regression test for yesterday's double-charge bug
 ```

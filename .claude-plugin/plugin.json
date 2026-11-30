@@ -8,6 +8,12 @@
   },
   "homepage": "https://github.com/JakeSwinford/jstack",
   "repository": "https://github.com/JakeSwinford/jstack",
-  "license": "MIT",
-  "keywords": ["skills", "prompting", "lint", "formal-verification", "testing", "pstack"]
+  "keywords": [
+    "skills",
+    "prompting",
+    "lint",
+    "formal-verification",
+    "testing",
+    "pstack"
+  ]
 }
